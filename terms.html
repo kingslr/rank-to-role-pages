@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Rank to Role - Terms & Privacy</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        color: #1a1a1a;
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 32px 24px 64px;
+        font-size: 18px;
+        line-height: 1.65;
+      }
+      h1 {
+        font-size: 24px;
+        margin-bottom: 4px;
+      }
+      h2 {
+        font-size: 19px;
+        margin-top: 32px;
+      }
+      .draft-notice {
+        background: #fff8e1;
+        border: 1px solid #e0c23a;
+        border-radius: 6px;
+        padding: 12px 16px;
+        font-size: 14px;
+        margin-top: 16px;
+      }
+      .updated {
+        color: #555;
+        font-size: 13px;
+        margin-top: 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Rank to Role - Terms of Service & Privacy Policy</h1>
+    <p class="updated">Last updated: November 2026</p>
+
+    <div class="draft-notice">
+      This is a plain-language draft, not a reviewed legal document. It should be read by a lawyer before anyone
+      relies on it as a real terms of service or privacy policy.
+    </div>
+
+    <h2>What this is</h2>
+    <p>
+      Rank to Role is a Chrome extension that reads the USAJOBS job posting you have open, compares it to your
+      resume, and shows a match score, gaps, possible matches, and optional civilian-language rewording suggestions.
+      It can also show resume lines that may be relevant to a posting's questionnaire.
+    </p>
+    <p>Rank to Role is operated by TOPI LLC, doing business as Rank to Role.</p>
+    <p><strong>Rank to Role is not affiliated with, endorsed by, or connected to USAJOBS, OPM, or any federal agency.</strong></p>
+
+    <h2>Not career, HR, or legal advice</h2>
+    <ul>
+      <li>
+        The match score, gaps, matches, and rewording suggestions are AI-generated. They can be wrong, incomplete, or
+        miss context, and they are not an official qualification determination. The actual hiring decision follows
+        federal HR rules this tool does not fully apply.
+      </li>
+      <li>Every AI suggestion is labeled "AI suggestion, check before using" - read and verify it yourself before using it anywhere in a real application.</li>
+      <li>
+        Rank to Role never writes the four Merit Hiring Plan essay answers, and never picks a rating, a Yes/No, or
+        any other questionnaire answer for you. For eligibility and preference questions (veterans' preference,
+        VEOA, military spouse, time-in-grade, and similar), it shows no suggestion at all - those are facts only
+        your own records (DD-214, VA letter) can answer. For self-rating and "do you meet" questions, it can show
+        resume lines that may be related, labeled so you know they're a suggestion to check, never an answer. For
+        conditions-of-employment and certification questions, it shows nothing. Those answers are always left
+        entirely to you.
+      </li>
+      <li>Every suggestion is only ever built from a line already in your own resume - it never invents experience you don't have.</li>
+      <li>
+        If a posting or questionnaire says it restricts AI assistance, Rank to Role turns off rewording help for
+        that posting on its own and shows a plain warning - but you're still responsible for following that agency's
+        rules.
+      </li>
+    </ul>
+
+    <h2>Accounts and subscriptions</h2>
+    <ul>
+      <li>Everyone gets 3 free scans with no account. Signing in with your email gets 3 more.</li>
+      <li>A paid subscription (monthly or quarterly) removes the scan limit, billed in advance through Stripe.</li>
+      <li>You can cancel anytime from "Manage subscription" - that stops future billing.</li>
+      <li>Payments already made for the current billing period are not refunded. There's no partial refund for canceling partway through a period.</li>
+      <li>If scans are temporarily paused (for example, due to a usage limit), a paused scan never counts against your free-scan total.</li>
+    </ul>
+
+    <h2>Your privacy, in plain terms</h2>
+    <ul>
+      <li><strong>Your resume file is processed on your own device.</strong> Parsing it into text happens entirely in your browser - the file itself is never uploaded anywhere.</li>
+      <li>
+        <strong>Personal ID information is stripped before anything leaves your browser.</strong> Social Security
+        numbers and DD-214 details are removed from your resume text before any part of it is sent anywhere - that
+        data is never taken, never transmitted, and never stored by us.
+      </li>
+      <li><strong>We don't store your resume.</strong> The cleaned text is sent once per scan to generate your results, and is not saved afterward.</li>
+      <li><strong>We never log your resume text</strong>, and it is never used to train any AI model.</li>
+      <li>
+        When you run a scan, the cleaned resume text and the posting's text are sent to our backend, which passes
+        them to Anthropic's Claude API to generate your results. That's the only outside service your resume content
+        is ever sent to. By Anthropic's current published policy, they don't use API data to train their models, and
+        they automatically delete API inputs and outputs within 30 days (longer only if required by law or their
+        Usage Policy). That's Anthropic's policy, not something we control, so check
+        <a href="https://platform.claude.com/docs/en/build-with-claude/api-and-data-retention" target="_blank" rel="noopener">their current data retention terms</a>
+        if you want the up-to-date details.
+      </li>
+      <li>
+        If you sign in, we store your email address, a scan count, and the subscription status tied to your
+        account. We also store "My applications" entries you save (job title, announcement number, match score and
+        fit, and anything you report back about the outcome and why), and your optional background profile (branch,
+        rank group, years of service, preference category) if you choose to fill one in. This data is used to run
+        the product (enforcing free-scan and subscription limits, showing your saved applications and reminders) -
+        we don't sell it or share it beyond the services listed below. If you join the beta program, your results
+        may also be used in anonymous accuracy numbers, never shown with your name or any other way to identify you,
+        as described on the beta sign-up screen.
+      </li>
+      <li>If you subscribe, Stripe handles your payment directly - we never see or store your card number. We store your Stripe customer and subscription IDs so we know your account is active.</li>
+      <li>Before signing in, your free-scan count lives only in your own browser's local storage, not on any server.</li>
+    </ul>
+
+    <h2>Who we share data with</h2>
+    <ul>
+      <li><strong>Anthropic</strong> - processes your resume and posting text for the one request that generates your results.</li>
+      <li><strong>Stripe</strong> - handles subscription payments.</li>
+      <li><strong>Supabase</strong> - hosts sign-in, the account database, and the backend functions above.</li>
+    </ul>
+    <p>We don't sell your data, and we don't share it with anyone else.</p>
+
+    <h2>No warranty</h2>
+    <p>
+      Rank to Role is provided as-is, with no guarantee about job search outcomes, match accuracy, or fitness for any
+      particular purpose. To the fullest extent the law allows, Rank to Role and its maker aren't liable for damages
+      arising from its use.
+    </p>
+
+    <h2>Changes</h2>
+    <p>These terms may be updated from time to time. Continuing to use the extension after a change means you accept the updated version.</p>
+
+    <h2>Questions</h2>
+    <p>TOPI LLC, doing business as Rank to Role<br />Contact: rank2role@gmail.com</p>
+  </body>
+</html>
