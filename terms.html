@@ -46,10 +46,19 @@
     <h1>Rank to Role - Terms of Service & Privacy Policy</h1>
     <p class="updated">Last updated: November 2026</p>
 
-    <div class="draft-notice">
+    <!-- Draft banner: shows only when SHOW_DRAFT_BANNER is true below. Keep it
+         true while this is still being reviewed by a lawyer; set it to false
+         (the default) before this page is treated as the live policy. -->
+    <div class="draft-notice" id="draft-notice" style="display: none">
       This is a plain-language draft, not a reviewed legal document. It should be read by a lawyer before anyone
       relies on it as a real terms of service or privacy policy.
     </div>
+    <script>
+      var SHOW_DRAFT_BANNER = false;
+      if (SHOW_DRAFT_BANNER) {
+        document.getElementById('draft-notice').style.display = 'block';
+      }
+    </script>
 
     <h2>What this is</h2>
     <p>
@@ -87,10 +96,17 @@
 
     <h2>Accounts and subscriptions</h2>
     <ul>
-      <li>Everyone gets 3 free scans with no account. Signing in with your email gets 3 more.</li>
-      <li>A paid subscription (monthly or quarterly) removes the scan limit, billed in advance through Stripe.</li>
-      <li>You can cancel anytime from "Manage subscription" - that stops future billing.</li>
-      <li>Payments already made for the current billing period are not refunded. There's no partial refund for canceling partway through a period.</li>
+      <li>Everyone gets 3 free scans with no account.</li>
+      <li>
+        Through December 31, 2026, signing in with your email gets 50 free scans. This is a limited-time plan for
+        this launch period, not a permanent allowance, and it may change once paid plans open.
+      </li>
+      <li>A beta invite code gives unlimited scans through March 31, 2027.</li>
+      <li>
+        Once paid plans open, a subscription removes the scan limit, billed in advance through Stripe. You can
+        cancel anytime from "Manage subscription" - that stops future billing. Payments already made for the
+        current billing period are not refunded, and there's no partial refund for canceling partway through one.
+      </li>
       <li>If scans are temporarily paused (for example, due to a usage limit), a paused scan never counts against your free-scan total.</li>
     </ul>
 
@@ -121,16 +137,43 @@
       </li>
       <li>
         If you sign in, we store your email address, a scan count, and the subscription status tied to your
-        account. We also store "My applications" entries you save (job title, announcement number, match score and
-        fit, and anything you report back about the outcome and why), and your optional background profile (branch,
-        rank group, years of service, preference category) if you choose to fill one in. This data is used to run
+        account. We also store "My applications" entries you save (job title, announcement number, your match score
+        and a summary of how many requirements matched, and anything you report back about the outcome and why), and
+        your optional background profile (branch, rank group, years of service, preference category) if you choose
+        to fill one in. This data is used to run
         the product (enforcing free-scan and subscription limits, showing your saved applications and reminders) -
         we don't sell it or share it beyond the services listed below. If you join the beta program, your results
         may also be used in anonymous accuracy numbers, never shown with your name or any other way to identify you,
         as described on the beta sign-up screen.
       </li>
       <li>If you subscribe, Stripe handles your payment directly - we never see or store your card number. We store your Stripe customer and subscription IDs so we know your account is active.</li>
+      <li>If you rate a rewording suggestion, we save your rating, the posting requirement it was for, and any reason you type, without your name or account.</li>
+      <li>If you join the waitlist, we store your email and whether you asked to hear about the daily digest, only to tell you when paid plans or the digest open. You can remove yourself from the waitlist anytime from the account menu.</li>
       <li>Before signing in, your free-scan count lives only in your own browser's local storage, not on any server.</li>
+      <li>
+        Rank to Role's use of information it reads in your browser (the USAJOBS posting you have open and the
+        resume you choose) follows the Chrome Web Store User Data Policy, including the Limited Use requirements.
+        It's used only to provide the job matching features you see. It's never used for ads, never sold and never
+        used to decide creditworthiness.
+      </li>
+    </ul>
+
+    <h2>Account and data deletion</h2>
+    <ul>
+      <li>
+        The main way: "Delete my account" on the My profile screen. It cancels any active subscription first, then
+        permanently deletes your email, scan count, saved My applications entries (your scores and anything you
+        reported about the outcome), your optional background profile, and your waitlist entry if you have one.
+        This can't be undone.
+      </li>
+      <li>
+        Backup way: email <a href="mailto:rank2role@gmail.com">rank2role@gmail.com</a> and we'll delete your
+        records within 14 days.
+      </li>
+      <li>
+        Rewording ratings (the thumbs up or down on a suggestion) are saved without your account or name attached,
+        so they can't be tied back to you or deleted on a per-person basis.
+      </li>
     </ul>
 
     <h2>Who we share data with</h2>
@@ -141,11 +184,26 @@
     </ul>
     <p>We don't sell your data, and we don't share it with anyone else.</p>
 
-    <h2>No warranty</h2>
+    <h2>No warranty and limitation of liability</h2>
     <p>
       Rank to Role is provided as-is, with no guarantee about job search outcomes, match accuracy, or fitness for any
       particular purpose. To the fullest extent the law allows, Rank to Role and its maker aren't liable for damages
       arising from its use.
+    </p>
+    <p>
+      To the extent the law allows, TOPI LLC's total liability for any claim related to the extension is limited to
+      whichever is greater: $50, or the subscription fees you paid in the 3 months before the claim.
+    </p>
+    <p>
+      You're responsible for following each agency's and USAJOBS's application rules, including any rules about AI
+      use. TOPI LLC isn't responsible for claims that come from using the extension in a way those rules don't
+      allow.
+    </p>
+
+    <h2>Governing law</h2>
+    <p>
+      These terms are governed by the laws of the State of Washington, without regard to conflict-of-law rules.
+      Disputes go to the state or federal courts in King County, Washington.
     </p>
 
     <h2>Changes</h2>
