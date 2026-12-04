@@ -44,7 +44,7 @@
   </head>
   <body>
     <h1>Rank to Role - Terms of Service & Privacy Policy</h1>
-    <p class="updated">Last updated: November 2026</p>
+    <p class="updated">Last updated: December 3, 2026</p>
 
     <!-- Draft banner: shows only when SHOW_DRAFT_BANNER is true below. Keep it
          true while this is still being reviewed by a lawyer; set it to false
@@ -86,7 +86,7 @@
         conditions-of-employment and certification questions, it shows nothing. Those answers are always left
         entirely to you.
       </li>
-      <li>Every suggestion is only ever built from a line already in your own resume - it never invents experience you don't have.</li>
+      <li>Every suggestion is only ever built from a line already in your own resume - it never invents experience you don't have. Resume lines shown by the questionnaire helper are checked against your resume text, and any line that isn't really there is dropped.</li>
       <li>
         If a posting or questionnaire says it restricts AI assistance, Rank to Role turns off rewording help for
         that posting on its own and shows a plain warning - but you're still responsible for following that agency's
@@ -118,17 +118,21 @@
     <h2>Your privacy, in plain terms</h2>
     <p id="data-use-disclosure-text">
       This is the same notice shown in the side panel before your first scan: when you scan, your resume text
-      (with your SSN, DD-214 details, disability and veterans' preference status, name and contact info removed)
-      and the posting are sent to our server and Anthropic's AI to score the job. Your resume isn't stored or used
-      to train AI.
+      (with your SSN, DD-214 details, disability and veterans' preference status, name and contact info
+      automatically removed, on a best-effort basis) and the posting are sent to our server and Anthropic's AI to
+      score the job. Your resume isn't stored or used to train AI. Check your resume and take out anything you
+      don't want sent.
     </p>
     <ul>
       <li><strong>Your resume file is processed on your own device.</strong> Parsing it into text happens entirely in your browser - the file itself is never uploaded anywhere.</li>
       <li>
-        <strong>Personal ID and contact information is stripped before anything leaves your browser.</strong> Your
-        Social Security number, DD-214 details, disability and veterans' preference status, name, and contact info
-        (email, phone, profile links, street address) are removed from your resume text before any part of it is
-        sent anywhere - that data is never taken, never transmitted, and never stored by us.
+        <strong>We automatically remove personal ID and contact information before anything leaves your
+        browser.</strong> Rank to Role looks for your Social Security number, DD-214 details, disability and
+        veterans' preference status, name, and contact info (email, phone, profile links, street address) in your
+        resume text and removes what it finds before any part of it is sent anywhere. This is automatic and best
+        effort: it works by recognizing common patterns, so it can miss something written in an unusual way (for
+        example, a Social Security number with no dashes or label). Check your resume and take out anything you
+        don't want sent before you scan.
       </li>
       <li><strong>We don't store your resume.</strong> The cleaned text is sent each time you scan or use a feature like rewording or the questionnaire helper, and is not saved afterward.</li>
       <li><strong>We never log your resume text</strong>, and it is never used to train any AI model.</li>
@@ -152,9 +156,9 @@
         accuracy numbers, never shown with your name or any way to identify you.
       </li>
       <li>If you subscribe, Stripe handles your payment directly - we never see or store your card number. We store your Stripe customer and subscription IDs so we know your account is active.</li>
-      <li>If you rate a rewording suggestion, we save your rating, the posting requirement it was for, and any reason you type, without your name or account.</li>
+      <li>If you rate a rewording suggestion, we save only your rating (thumbs up or down) and, for a thumbs down, the reason category you pick. No text from your resume or the posting, and no name or account.</li>
       <li>If you join the digest interest list, we store your email, only to tell you when the daily digest is ready. You can remove yourself from the list anytime from the account menu.</li>
-      <li>Before signing in, your free-scan count lives only in your own browser's local storage, not on any server.</li>
+      <li>Before you sign in, the extension creates a random ID (saved in your browser's site data for usajobs.gov), and our server stores that ID with your free-scan count so the 3 free scans can be enforced. It's not tied to your name, email, or resume, and it's only used for the free-scan limit.</li>
       <li>
         Rank to Role's use of information it reads in your browser (the USAJOBS posting you have open and the
         resume you choose) follows the Chrome Web Store User Data Policy, including the Limited Use requirements.
@@ -167,23 +171,23 @@
     <ul>
       <li>
         The main way: "Delete my account" on the My profile screen. It cancels any active subscription first, then
-        permanently deletes your email, scan count, saved My applications entries (your scores and anything you
-        reported about the outcome), your optional background profile, and your digest list entry if you have one.
-        This can't be undone.
+        permanently deletes your email, scan counts, all your saved applications (every My applications entry,
+        with your scores and anything you reported about the outcome), your optional background profile, your
+        subscription record, and your digest list entry if you have one. This can't be undone.
       </li>
       <li>
         Backup way: email <a href="mailto:hello@rank2role.app">hello@rank2role.app</a> and we'll delete your
         records within 14 days.
       </li>
       <li>
-        Rewording ratings (the thumbs up or down on a suggestion) are saved without your account or name attached,
-        so they can't be tied back to you or deleted on a per-person basis.
+        Rewording ratings (the thumbs up or down and a reason category) are saved without your account, name, or
+        any text attached, so they can't be tied back to you or deleted on a per-person basis.
       </li>
     </ul>
 
     <h2>Who we share data with</h2>
     <ul>
-      <li><strong>Anthropic</strong> - processes your resume and posting text for the one request that generates your results.</li>
+      <li><strong>Anthropic</strong> - processes your resume and posting text to generate your results. A single scan may send more than one request to Claude, to keep results consistent.</li>
       <li><strong>Stripe</strong> - handles subscription payments.</li>
       <li><strong>Supabase</strong> - hosts sign-in, the account database, and the backend functions above.</li>
       <li><strong>Resend</strong> - sends the sign-in email. It only receives your email address, to deliver that one email.</li>
